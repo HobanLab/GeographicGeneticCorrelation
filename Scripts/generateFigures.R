@@ -65,23 +65,47 @@ m <- leaflet() |>
   addTiles() 
 
 # try buffer options first 
-addBuffer <- function(map, object, color){
+addBuffer <- function(map, object, color, fillOpacity = 1){
   map2 <- map |>
     addPolygons(data = object,
                 color = color,
-                fillOpacity = 0.8
-                # stroke = NA
+                fillColor = color,
+                fillOpacity = fillOpacity,
+                stroke = FALSE
                 )
 }
 addPoint <- function(map, object, color){
-  
+
+}
+
+# export location for the map elements
+outDir <- "Datasets"
+if(!dir.exists(outDir)){dir.create(outDir, recursive = TRUE)}
+
+# write the leaflet map as html, and as png when webshot2 is installed
+exportMap <- function(map, name){
+  html <- file.path(normalizePath(outDir), paste0(name, ".html"))
+  htmlwidgets::saveWidget(widget = map, file = html, selfcontained = TRUE)
+  if(requireNamespace("webshot2", quietly = TRUE)){
+    webshot2::webshot(url = html,
+                      file = file.path(outDir, paste0(name, ".png")),
+                      vwidth = 1200, vheight = 1400, zoom = 2, delay = 2)
+  }
+}
+# write the spatial objects used in a map as layers of a single geopackage
+exportLayers <- function(layers, name){
+  gpkg <- file.path(outDir, paste0(name, ".gpkg"))
+  for(i in seq_along(layers)){
+    terra::writeVector(x = layers[[i]], filename = gpkg, layer = names(layers)[i],
+                       overwrite = i == 1, insert = i > 1)
+  }
 }
 
 
 
 mb <- m |> 
   # addBuffer(object = km200, color = "Green")|>
-  addBuffer(object = km50, color = "#31a354")
+  addBuffer(object = km50, color = "#31a354", fillOpacity = 0.8)
   # addBuffer(object = km25, color = "Green")|>
   # addBuffer(object = km5, color = "Green") |>
 
@@ -92,15 +116,23 @@ mba <- mb |>
   addBuffer(object = s25, color = "#bcbddc")|>
   addBuffer(object = s5, color = "#dadaeb")
 
-mba |>   
-  addCircles(data = p1, 
+bufferMap <- mba |>
+  addCircles(data = p1,
              color =  "#253494",
              fillColor = "black",
              opacity =1,
              stroke = 0.5,
              weight = 3)|>
-  addCircles(data = selected, color =  "#fe9929") 
-  
+  addCircles(data = selected, color =  "#fe9929")
+bufferMap
+
+# write out the total buffer map and its layers
+exportMap(map = bufferMap, name = "QULO_totalBuffer")
+exportLayers(layers = list(allPoints = p1, selectedPoints = selected,
+                           all50km = km50,
+                           selected5km = s5, selected25km = s25, selected50km = s50),
+             name = "QULO_totalBuffer")
+
 
 
 # SDM method  -------------------------------------------------------------
@@ -133,9 +165,8 @@ ar50 <- terra::expanse(x = sr50, unit = "km")
 mb <- m |> 
   addPolygons(data = r50,
               color = "#31a354",
-              stroke = NA,
-              opacity = 1,
-              fillOpacity = 1
+              stroke = FALSE,
+              fillOpacity = 0.8
   )
   # addBuffer(object = km200, color = "Green")|>
   # addBuffer(object = r50, color = "Green")
@@ -149,14 +180,22 @@ mba<- mb |>
   addBuffer(object = sr25, color = "#bcbddc")|>
   addBuffer(object = sr5, color = "#dadaeb")
 
-mba |>   
-  addCircles(data = p1, 
+sdmMap <- mba |>
+  addCircles(data = p1,
              color =  "#253494",
              fillColor = "black",
              opacity = 1,
              stroke = 0.5,
              weight = 3)|>
-  addCircles(data = selected, color =  "#fe9929") 
+  addCircles(data = selected, color =  "#fe9929")
+sdmMap
+
+# write out the sdm map and its layers
+exportMap(map = sdmMap, name = "QULO_sdm")
+exportLayers(layers = list(allPoints = p1, selectedPoints = selected,
+                           sdm = poly2, all50km = r50,
+                           selected5km = sr5, selected25km = sr25, selected50km = sr50),
+             name = "QULO_sdm")
 
 ### todo 
 # both buffer and the sdm map 
