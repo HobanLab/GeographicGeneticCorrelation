@@ -1,0 +1,131 @@
+code,species,variable,description,units,vsurfRank,vsurfImportance,retainedInFinalModel,nPresencePoints,meanTestAUC,meanTrainingThreshold
+QUAC,Quercus acerifolia,bio_10,Mean temperature of warmest quarter,°C,1,0.004784461927511391,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_12,Annual precipitation,mm,2,0.004433943416542606,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_25,Aspect (East-West),degrees,3,0.0044249122808472565,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_26,Slope,degrees,4,0.004197652104468226,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_09,Mean temperature of driest quarter,°C,5,0.004023485814631101,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_11,Mean temperature of coldest quarter,°C,6,0.003535665169507685,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_23,Altitude,m,7,0.0033495993991515967,FALSE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_16,Precipitation of wettest quarter,mm,8,0.002821416741878249,FALSE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_21,Water vapor pressure,kPa,9,0.002622485244495589,FALSE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_05,Maximum temperature of warmest month,°C,10,0.0023280456985591345,FALSE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_18,Precipitation of warmest quarter,mm,11,0.0021972674569952053,FALSE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_01,Annual mean temperature,°C,12,0.0018220418621931163,FALSE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_03,Isothermality,N/A,13,0.0015375767604276303,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_02,Mean diurnal temperature range,°C,14,0.0014104182286537351,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_20,Solar radiation,kJ m-2 day-1,15,0.00137474818102883,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_08,Mean temperature of wettest quarter,°C,16,0.0013237077048817406,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_17,Precipitation of driest quarter,mm,17,0.0011971397311062169,FALSE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_15,Precipitation seasonality (coefficient of variation),%,18,0.001113073917001869,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_04,Temperature seasonality (standard deviation),°C,19,9.711411667543739e-4,FALSE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_22,Wind speed,m s-1,20,8.917262438078252e-4,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_19,Precipitation of coldest quarter,mm,21,7.944701916659615e-4,FALSE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_06,Minimum temperature of coldest month,°C,22,6.971285334009689e-4,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_07,Temperature annual range,°C,23,5.552427567835022e-4,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_24,Aspect (North-South),degrees,24,4.291298397240522e-4,TRUE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_14,Precipitation of driest month,mm,25,2.9902516791795213e-4,FALSE,91,0.999,0.203
+QUAC,Quercus acerifolia,bio_13,Precipitation of wettest month,mm,26,2.7651978136214233e-4,TRUE,91,0.999,0.203
+YUBR,Yucca brevifolia,bio_06,Minimum temperature of coldest month,°C,1,0.041849814132237456,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_15,Precipitation seasonality (coefficient of variation),%,2,0.028162793860214926,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_20,Solar radiation,kJ m-2 day-1,3,0.016243598523595002,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_11,Mean temperature of coldest quarter,°C,4,0.014296518144153341,FALSE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_17,Precipitation of driest quarter,mm,5,0.010997770360820953,FALSE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_09,Mean temperature of driest quarter,°C,6,0.0066085056845800235,FALSE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_01,Annual mean temperature,°C,7,0.006397710609898735,FALSE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_24,Aspect (North-South),degrees,8,0.005452759031328249,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_02,Mean diurnal temperature range,°C,9,0.00521580168290536,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_12,Annual precipitation,mm,10,0.004813784892954456,FALSE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_22,Wind speed,m s-1,11,0.00464579502634011,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_10,Mean temperature of warmest quarter,°C,12,0.004240995213491889,FALSE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_07,Temperature annual range,°C,13,0.003519793988995531,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_19,Precipitation of coldest quarter,mm,14,0.002955780739441605,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_03,Isothermality,N/A,15,0.002773629127861895,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_16,Precipitation of wettest quarter,mm,16,0.0024661552716427814,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_18,Precipitation of warmest quarter,mm,17,0.002457352222044272,FALSE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_23,Altitude,m,18,0.0023775722901868846,FALSE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_04,Temperature seasonality (standard deviation),°C,19,0.002083952959425845,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_21,Water vapor pressure,kPa,20,0.0020373995421076037,FALSE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_13,Precipitation of wettest month,mm,21,0.0014443354003612844,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_14,Precipitation of driest month,mm,22,0.001298546182272533,FALSE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_08,Mean temperature of wettest quarter,°C,23,0.0010598541304622873,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_26,Slope,degrees,24,9.594083399230384e-4,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_25,Aspect (East-West),degrees,25,5.892365329993091e-4,TRUE,319,0.999,0.338
+YUBR,Yucca brevifolia,bio_05,Maximum temperature of warmest month,°C,26,5.153525092888657e-4,FALSE,319,0.999,0.338
+QULO,Quercus lobata,bio_08,Mean temperature of wettest quarter,°C,1,0.03201747073521663,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_19,Precipitation of coldest quarter,mm,2,0.030142893360725023,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_13,Precipitation of wettest month,mm,3,0.029542873467891556,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_09,Mean temperature of driest quarter,°C,4,0.026833475947894588,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_10,Mean temperature of warmest quarter,°C,5,0.026682279566497373,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_12,Annual precipitation,mm,6,0.026584989631426525,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_16,Precipitation of wettest quarter,mm,7,0.026401308341237377,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_11,Mean temperature of coldest quarter,°C,8,0.025222748850542764,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_15,Precipitation seasonality (coefficient of variation),%,9,0.024087022702158782,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_06,Minimum temperature of coldest month,°C,10,0.02363789586245735,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_18,Precipitation of warmest quarter,mm,11,0.023126587152516347,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_01,Annual mean temperature,°C,12,0.02235555719763564,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_03,Isothermality,N/A,13,0.022323614545923194,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_21,Water vapor pressure,kPa,14,0.02018756675807285,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_23,Altitude,m,15,0.020162813577694914,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_20,Solar radiation,kJ m-2 day-1,16,0.018831291043530634,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_04,Temperature seasonality (standard deviation),°C,17,0.01844333820092693,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_26,Slope,degrees,18,0.01714207472774746,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_05,Maximum temperature of warmest month,°C,19,0.017118601973664452,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_17,Precipitation of driest quarter,mm,20,0.01637642918984299,FALSE,436,0.875,0.39
+QULO,Quercus lobata,bio_07,Temperature annual range,°C,21,0.01605884223514292,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_22,Wind speed,m s-1,22,0.013992274644862218,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_02,Mean diurnal temperature range,°C,23,0.01254634507478995,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_24,Aspect (North-South),degrees,24,0.01193144978809312,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_25,Aspect (East-West),degrees,25,0.006066324345023928,TRUE,436,0.875,0.39
+QULO,Quercus lobata,bio_14,Precipitation of driest month,mm,26,0.0032174519820982327,FALSE,436,0.875,0.39
+PICO,Pinus contorta,bio_07,Temperature annual range,°C,1,0.04865113851109398,TRUE,2880,0.915,0.354
+PICO,Pinus contorta,bio_04,Temperature seasonality (standard deviation),°C,2,0.0346939958907641,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_19,Precipitation of coldest quarter,mm,3,0.032775369789040866,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_10,Mean temperature of warmest quarter,°C,4,0.026540041701477647,TRUE,2880,0.915,0.354
+PICO,Pinus contorta,bio_13,Precipitation of wettest month,mm,5,0.025888030171747525,TRUE,2880,0.915,0.354
+PICO,Pinus contorta,bio_20,Solar radiation,kJ m-2 day-1,6,0.019871624034866423,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_12,Annual precipitation,mm,7,0.019086536634583436,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_08,Mean temperature of wettest quarter,°C,8,0.018365755073808603,TRUE,2880,0.915,0.354
+PICO,Pinus contorta,bio_05,Maximum temperature of warmest month,°C,9,0.018197969707719364,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_26,Slope,degrees,10,0.016373945537382344,TRUE,2880,0.915,0.354
+PICO,Pinus contorta,bio_16,Precipitation of wettest quarter,mm,11,0.01571828421149808,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_01,Annual mean temperature,°C,12,0.015440822652364003,TRUE,2880,0.915,0.354
+PICO,Pinus contorta,bio_09,Mean temperature of driest quarter,°C,13,0.01535676274057235,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_17,Precipitation of driest quarter,mm,14,0.014982376945370844,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_03,Isothermality,N/A,15,0.014581410450821756,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_14,Precipitation of driest month,mm,16,0.014098000928824045,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_11,Mean temperature of coldest quarter,°C,17,0.013433593387636908,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_15,Precipitation seasonality (coefficient of variation),%,18,0.01266532250287272,TRUE,2880,0.915,0.354
+PICO,Pinus contorta,bio_06,Minimum temperature of coldest month,°C,19,0.012433633463617517,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_02,Mean diurnal temperature range,°C,20,0.011150829077315171,TRUE,2880,0.915,0.354
+PICO,Pinus contorta,bio_18,Precipitation of warmest quarter,mm,21,0.010247595676273868,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_21,Water vapor pressure,kPa,22,0.010074395320693723,FALSE,2880,0.915,0.354
+PICO,Pinus contorta,bio_22,Wind speed,m s-1,23,0.007613926935931239,TRUE,2880,0.915,0.354
+PICO,Pinus contorta,bio_23,Altitude,m,24,0.0054430980563035655,TRUE,2880,0.915,0.354
+PICO,Pinus contorta,bio_24,Aspect (North-South),degrees,25,8.237366038798967e-4,TRUE,2880,0.915,0.354
+PICO,Pinus contorta,bio_25,Aspect (East-West),degrees,26,3.2082800168439107e-4,TRUE,2880,0.915,0.354
+MIGU,Mimulus guttatus,bio_19,Precipitation of coldest quarter,mm,1,0.04313646033038626,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_16,Precipitation of wettest quarter,mm,2,0.034290105938292036,FALSE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_13,Precipitation of wettest month,mm,3,0.02362143489705617,FALSE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_12,Annual precipitation,mm,4,0.023580917064455306,FALSE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_18,Precipitation of warmest quarter,mm,5,0.017678109304166603,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_20,Solar radiation,kJ m-2 day-1,6,0.017266790923126947,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_15,Precipitation seasonality (coefficient of variation),%,7,0.015294587847613691,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_03,Isothermality,N/A,8,0.014260988460964685,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_17,Precipitation of driest quarter,mm,9,0.013344029573491373,FALSE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_14,Precipitation of driest month,mm,10,0.010945947472728064,FALSE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_05,Maximum temperature of warmest month,°C,11,0.010702972233885845,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_10,Mean temperature of warmest quarter,°C,12,0.010314016729308616,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_11,Mean temperature of coldest quarter,°C,13,0.010023644611433933,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_02,Mean diurnal temperature range,°C,14,0.009887252345076867,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_06,Minimum temperature of coldest month,°C,15,0.009774428133076404,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_07,Temperature annual range,°C,16,0.009636609748449189,FALSE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_21,Water vapor pressure,kPa,17,0.009538063096719394,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_08,Mean temperature of wettest quarter,°C,18,0.008927378362513488,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_01,Annual mean temperature,°C,19,0.00873969457951066,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_04,Temperature seasonality (standard deviation),°C,20,0.008217662849263598,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_09,Mean temperature of driest quarter,°C,21,0.007601448667123794,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_26,Slope,degrees,22,0.007006795678912723,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_22,Wind speed,m s-1,23,0.006324699131955035,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_23,Altitude,m,24,0.005183750037292998,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_24,Aspect (North-South),degrees,25,8.221179019267966e-4,TRUE,255,0.845,0.274
+MIGU,Mimulus guttatus,bio_25,Aspect (East-West),degrees,26,7.077925578439174e-4,TRUE,255,0.845,0.274

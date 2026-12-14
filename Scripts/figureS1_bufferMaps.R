@@ -26,9 +26,11 @@ polyLabels <- c(all50km = "All samples, 50 km buffer",
                 selected50km = "Selected samples, 50 km buffer",
                 selected25km = "Selected samples, 25 km buffer",
                 selected5km = "Selected samples, 5 km buffer")
-polyColors <- setNames(c(scales::alpha("#31a354", 0.8), "#54278f", "#bcbddc", "#dadaeb"),
+# Selected sample buffers go from dark (5 km) to light (50 km) purple
+polyColors <- setNames(c(scales::alpha("#31a354", 0.8), "#bcbddc", "#807dba", "#3f007d"),
                        polyLabels)
-pointColors <- c("All samples" = "#253494", "Selected samples" = "#fe9929")
+# Orange markers stand out against the purple buffers; selected samples in yellow to separate them
+pointColors <- c("All samples" = "#fe9929", "Selected samples" = "#ffff33")
 pointSizes <- c("All samples" = 0.5, "Selected samples" = 1.4)
 
 # BASEMAP ----
@@ -37,8 +39,8 @@ bb <- sf::st_bbox(buff$all50km)
 pad <- 0.04 * c(bb["xmax"] - bb["xmin"], bb["ymax"] - bb["ymin"])
 bb[c("xmin", "xmax")] <- bb[c("xmin", "xmax")] + c(-1, 1) * pad[1]
 bb[c("ymin", "ymax")] <- bb[c("ymin", "ymax")] + c(-1, 1) * pad[2]
-# Same OpenStreetMap tiles as leaflet::addTiles()
-provider <- "OpenStreetMap"
+# Esri shaded relief: terrain with no place names, so the buffers read clearly
+provider <- "Esri.WorldShadedRelief"
 tiles <- maptiles::get_tiles(x = sf::st_as_sfc(bb), provider = provider, zoom = 7, crop = TRUE)
 
 # PLOTTING ----
@@ -87,8 +89,8 @@ panelMap <- function(layers, title, showSitePoints = TRUE){
 
 # Combine the two panels: SDM on the left, Total buffer on the right, shared legend below
 buildFigure <- function(showSitePoints = TRUE){
-  panelMap(sdm, "SDM", showSitePoints) +
-    panelMap(buff, "Total buffer", showSitePoints) +
+  panelMap(sdm, "SDM approach", showSitePoints) +
+    panelMap(buff, "Total buffer approach", showSitePoints) +
     patchwork::plot_layout(guides = "collect", axes = "collect") +
     patchwork::plot_annotation(tag_levels = "A", caption = maptiles::get_credit(provider),
                                theme = theme(plot.caption = element_text(size = 5.5,
@@ -99,7 +101,9 @@ buildFigure <- function(showSitePoints = TRUE){
 
 # Write images to disc: with the sample markers at the selected sites, and without
 figWidth <- 7.5; figHeight <- 6.6; figDpi <- 600
-ggsave("Datasets/figureS1_QULO_bufferMaps.png", buildFigure(showSitePoints = TRUE),
+ggsave("Datasets/figureS1/figureS1_QULO_bufferMaps.png",
+       buildFigure(showSitePoints = TRUE),
        width = figWidth, height = figHeight, dpi = figDpi, bg = "white")
-ggsave("Datasets/figureS1_QULO_bufferMaps_noSitePoints.png", buildFigure(showSitePoints = FALSE),
+ggsave("Datasets/figureS1/figureS1_QULO_bufferMaps_noSitePoints.png",
+       buildFigure(showSitePoints = FALSE),
        width = figWidth, height = figHeight, dpi = figDpi, bg = "white")

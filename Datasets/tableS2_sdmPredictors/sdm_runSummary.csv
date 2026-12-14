@@ -1,0 +1,6 @@
+code,species,nPresencePoints,meanTestAUC,meanTrainingThreshold,nCandidateVariables,nRetainedVariables,retainedVariables
+QUAC,Quercus acerifolia,91,0.999,0.203,26,16,bio_10; bio_12; bio_25; bio_26; bio_09; bio_11; bio_03; bio_02; bio_20; bio_08; bio_15; bio_22; bio_06; bio_07; bio_24; bio_13
+YUBR,Yucca brevifolia,319,0.999,0.338,26,15,bio_06; bio_15; bio_20; bio_24; bio_02; bio_22; bio_07; bio_19; bio_03; bio_16; bio_04; bio_13; bio_08; bio_26; bio_25
+QULO,Quercus lobata,436,0.875,0.39,26,12,bio_08; bio_19; bio_09; bio_15; bio_03; bio_04; bio_26; bio_07; bio_22; bio_02; bio_24; bio_25
+PICO,Pinus contorta,2880,0.915,0.354,26,12,bio_07; bio_10; bio_13; bio_08; bio_26; bio_01; bio_15; bio_02; bio_22; bio_23; bio_24; bio_25
+MIGU,Mimulus guttatus,255,0.845,0.274,26,20,bio_19; bio_18; bio_20; bio_15; bio_03; bio_05; bio_10; bio_11; bio_02; bio_06; bio_21; bio_08; bio_01; bio_04; bio_09; bio_26; bio_22; bio_23; bio_24; bio_25
